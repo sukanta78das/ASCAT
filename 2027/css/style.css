@@ -282,3 +282,83 @@ li {
     background: #084298;
     color: white;
 }
+
+
+/* ================= SPONSORS SECTION ================= */
+
+.sponsors-section {
+    background: #eef4fa;
+    padding: 65px 0 75px;
+    margin-top: 30px;
+    border-top: 1px solid #d8e3ef;
+    border-bottom: 1px solid #d8e3ef;
+}
+
+.sponsors-heading {
+    margin-bottom: 25px;
+}
+
+.sponsors-label {
+    display: inline-block;
+    color: #2874a6;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.sponsors-heading h2 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #173b5e;
+    margin-bottom: 12px;
+}
+
+.sponsors-heading p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.sponsor-card {
+    background: #ffffff;
+    border: 1px solid #e0e8f0;
+    border-radius: 12px;
+    padding: 30px 20px;
+    min-height: 190px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.sponsor-card:hover {
+    transform: translateY(-6px);
+    border-color: #8bb8df;
+    box-shadow: 0 10px 25px rgba(30, 70, 110, 0.10);
+}
+
+.sponsor-logo {
+    max-width: 220px;
+    max-height: 85px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 18px;
+}
+
+.sponsor-card h5 {
+    color: #244968;
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.sponsor-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.sponsor-link:hover h5 {
+    color: #2874a6;
+}
