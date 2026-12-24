@@ -80,3 +80,26 @@ step();
 window.onload = function(){
 initBackground();
 };
+
+document.querySelectorAll('.speaker-img').forEach(img => {
+    function adjustImage() {
+        const ratio = img.naturalWidth / img.naturalHeight;
+
+        if (ratio < 0.85) {
+            // Portrait image
+            img.style.objectFit = 'contain';
+        } else if (ratio > 1.3) {
+            // Landscape image
+            img.style.objectFit = 'contain';
+        } else {
+            // Nearly square image
+            img.style.objectFit = 'cover';
+        }
+    }
+
+    if (img.complete && img.naturalWidth) {
+        adjustImage();
+    } else {
+        img.addEventListener('load', adjustImage);
+    }
+});
