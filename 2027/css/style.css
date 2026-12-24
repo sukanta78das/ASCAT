@@ -239,15 +239,14 @@ li {
 }
 
 .speaker-img {
-    width: 50%;
-    aspect-ratio: 1 / 1;
-    height: auto;
+    width: 200px;
+    height: 220px;
     object-fit: contain;
+    object-position: center;
     border-radius: 8px;
-    border: none;
-    background: #f8f9fa;
+    display: block;
+    margin: 0 auto 15px;
 }
-
 .speaker-card h4 {
     font-weight: 700;
     color: #222;
